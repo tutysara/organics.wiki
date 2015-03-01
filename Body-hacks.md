@@ -7,7 +7,15 @@
 * Native grains
 * Quality over quantity of meat - eat it as a spice - whole animal meat or eat is as a feast
 * non meat proteins - beans
-* fermented foods
+* fermented foods (fermented millet in cameroon west africa)
 * Indigenous oil - one that can be made in mathathe (ammi)
+* healing spices
+* sweets and salts from whole foods (beaten up yams etc)
+
+#### Eating traditions
+* communal eating
+* Modified fast
+* Hara Hachi Bhu
+* siga siga
 
 
