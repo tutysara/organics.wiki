@@ -19,4 +19,8 @@
 * siga siga
 
 #### Misc notes
-read rudalph steiner
+* read rudalph steiner
+* gut finger print - reversible in few weeks - fermicudes reduces on healthy diet
+* common meal frequency - evening meals is not the big meal
+* eating is culture
+
