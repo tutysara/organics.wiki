@@ -25,3 +25,10 @@
 * common meal frequency - evening meals is not the big meal
 * eating is culture
 
+### Clean days
+Jan - 20
+Feb - 18
+Mar - 20
+Apr - 18
+May - 18
+Jun - 16
