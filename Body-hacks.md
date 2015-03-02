@@ -26,9 +26,9 @@
 * eating is culture
 
 ### Clean days
-Jan - 20
-Feb - 18
-Mar - 20
-Apr - 18
-May - 18
-Jun - 16
+1. Jan - 20
+2. Feb - 18
+3. Mar - 20
+4. Apr - 18
+5. May - 18
+6. Jun - 16
