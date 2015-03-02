@@ -3,6 +3,7 @@
 * hara hachi bhu - 80% full - Okhinawa - meat is the spice
 
 ### Daphine Miller talk sumary
+* url - https://www.youtube.com/watch?v=Z_VC4Ya6i1I
 * local produce - intestine near farm - put knees inside eat dirt
 * Native grains
 * Quality over quantity of meat - eat it as a spice - whole animal meat or eat is as a feast
