@@ -34,5 +34,6 @@
 6. Jun - 16
 
 ### Daphne Miller - Farmacology
+* url - https://www.youtube.com/watch?v=8EeYTBaG3Oc
 * one question to ask to select good farm - if the farmer eats from his own farm and feeds to his children from his farm, treats farm as part of his family
 * our responsibility - put things in soil which you are willing to eat
