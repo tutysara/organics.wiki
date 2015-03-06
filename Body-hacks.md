@@ -32,3 +32,7 @@
 4. Apr - 18
 5. May - 18
 6. Jun - 16
+
+### Daphne Miller - Farmacology
+* one question to ask to select good farm - if the farmer eats from his own farm and feeds to his children from his farm, treats farm as part of his family
+* our responsibility - put things in soil which you are willing to eat
