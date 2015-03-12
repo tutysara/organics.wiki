@@ -41,3 +41,8 @@
 ### Meal Spacing
 * 4 hrs inbetween meals is optimum
 * green tea, lemon juice, triphala soup, granny smith apple are ok after 2.5 hrs
+
+### invisible health
+* if you heal yourself you heal half of the relationship and heal the world - paul chek
+* practise forgiveness - mams, weston price foundation
+* bioenergetics to remove block, have energy/love flowing - elliot
